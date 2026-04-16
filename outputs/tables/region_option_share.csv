@@ -1,0 +1,36 @@
+region,option_selected,votes,group_percentage
+Central,Brand A,82,31.54
+Central,Brand B,78,30.0
+Central,Brand C,53,20.38
+Central,Brand D,36,13.85
+Central,Undecided,10,3.85
+Central,No Response,1,0.38
+East,Brand B,82,31.78
+East,Brand C,67,25.97
+East,Brand A,61,23.64
+East,Brand D,41,15.89
+East,Undecided,6,2.33
+East,No Response,1,0.39
+North,Brand A,140,38.36
+North,Brand B,100,27.4
+North,Brand C,62,16.99
+North,Brand D,50,13.7
+North,Undecided,9,2.47
+North,No Response,4,1.1
+South,Brand B,104,33.23
+South,Brand A,103,32.91
+South,Brand C,55,17.57
+South,Brand D,41,13.1
+South,Undecided,7,2.24
+South,No Response,3,0.96
+Unknown,Brand A,11,36.67
+Unknown,Brand B,7,23.33
+Unknown,Brand C,6,20.0
+Unknown,Brand D,5,16.67
+Unknown,No Response,1,3.33
+West,Brand A,92,33.58
+West,Brand B,80,29.2
+West,Brand D,46,16.79
+West,Brand C,39,14.23
+West,Undecided,12,4.38
+West,No Response,5,1.82

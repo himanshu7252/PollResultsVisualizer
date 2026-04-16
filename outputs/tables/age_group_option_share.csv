@@ -1,0 +1,37 @@
+age_group,option_selected,votes,group_percentage
+18-24,Brand A,135,31.25
+18-24,Brand B,134,31.02
+18-24,Brand C,85,19.68
+18-24,Brand D,67,15.51
+18-24,Undecided,8,1.85
+18-24,No Response,3,0.69
+25-34,Brand B,142,31.49
+25-34,Brand A,138,30.6
+25-34,Brand C,84,18.63
+25-34,Brand D,71,15.74
+25-34,Undecided,12,2.66
+25-34,No Response,4,0.89
+35-44,Brand A,114,39.04
+35-44,Brand B,74,25.34
+35-44,Brand C,62,21.23
+35-44,Brand D,29,9.93
+35-44,Undecided,10,3.42
+35-44,No Response,3,1.03
+45-54,Brand B,59,32.96
+45-54,Brand A,52,29.05
+45-54,Brand C,30,16.76
+45-54,Brand D,29,16.2
+45-54,Undecided,7,3.91
+45-54,No Response,2,1.12
+55+,Brand A,39,31.45
+55+,Brand B,37,29.84
+55+,Brand D,22,17.74
+55+,Brand C,20,16.13
+55+,Undecided,4,3.23
+55+,No Response,2,1.61
+Unknown,Brand A,11,50.0
+Unknown,Brand B,5,22.73
+Unknown,Undecided,3,13.64
+Unknown,Brand C,1,4.55
+Unknown,Brand D,1,4.55
+Unknown,No Response,1,4.55
